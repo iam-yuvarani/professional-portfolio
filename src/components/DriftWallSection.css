@@ -1,0 +1,146 @@
+/* =========================================================
+   DRIFT WALL SECTION
+========================================================= */
+
+.drift-wall-section {
+  position: relative;
+  width: 100%;
+  height: 650px;
+  overflow: hidden;
+  background: #000000;
+}
+
+
+/* =========================================================
+   DRIFT WALL BACKGROUND
+========================================================= */
+
+.drift-wall-background {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  z-index: 1;
+}
+
+
+/* =========================================================
+   CENTER CONTENT
+========================================================= */
+
+.drift-wall-content {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+
+  transform: translate(-50%, -50%);
+
+  z-index: 20;
+
+  width: 100%;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  text-align: center;
+
+  pointer-events: none;
+}
+
+/* =========================================================
+   CENTER HEADING
+========================================================= */
+
+
+
+.drift-wall-content h2 {
+  margin: 0;
+
+  font-family: Georgia, "Times New Roman", serif;
+
+  font-size: clamp(40px, 3vw, 60px);
+
+  font-weight: 400;
+
+  font-style: italic;
+
+  letter-spacing: -3px;
+
+  line-height: 1;
+
+  color: #ffffff;
+
+  text-shadow:
+    0 2px 20px rgba(0, 0, 0, 0.45);
+}
+
+
+
+/* =========================================================
+   1024px - TABLET / SMALL DESKTOP
+========================================================= */
+
+@media (max-width: 1024px) {
+
+  .drift-wall-section {
+    height: 580px;
+  }
+
+  .drift-wall-content {
+    width: 90%;
+  }
+
+  .drift-wall-content h2 {
+    font-size: 54px;
+    letter-spacing: -2.5px;
+    line-height: 1;
+  }
+
+}
+
+
+/* =========================================================
+   768px - TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .drift-wall-section {
+    height: 520px;
+  }
+
+  .drift-wall-content {
+    width: 88%;
+  }
+
+  .drift-wall-content h2 {
+    font-size: 46px;
+    letter-spacing: -2px;
+    line-height: 1.05;
+  }
+
+}
+
+
+/* =========================================================
+   425px - MOBILE
+========================================================= */
+
+@media (max-width: 425px) {
+
+  .drift-wall-section {
+    height: 460px;
+  }
+
+  .drift-wall-content {
+    width: 92%;
+  }
+
+  .drift-wall-content h2 {
+    font-size: 34px;
+    letter-spacing: -1.2px;
+    line-height: 1.08;
+  }
+
+}

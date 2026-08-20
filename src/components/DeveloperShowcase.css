@@ -1,0 +1,638 @@
+/* =========================================================
+   DEVELOPER SHOWCASE
+========================================================= */
+
+.developer-showcase {
+  width: 100%;
+  padding: 10px 50px ;
+  background: #ffffff;
+  overflow: hidden;
+}
+
+/* =========================================================
+   HEADER
+========================================================= */
+.web-showcase-header {
+    width: 100%;
+    padding: 20px;
+    margin:  0   ;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* =========================================================
+   HEADING + PARAGRAPH
+========================================================= */
+
+.web-showcase-heading {
+    width: 100%;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.web-showcase-heading h2 {
+    margin: 0;
+
+    width: 100%;
+    
+    font-family: Georgia, "Times New Roman", serif;
+
+    font-size: 39px;
+    font-weight: 200;
+
+   padding: 10px;
+
+    color: #111;
+
+    text-align: center;
+    align-items: center;
+}
+
+
+/* =========================================================
+   PARAGRAPH
+========================================================= */
+
+.web-showcase-heading p {
+    margin:  0;
+
+    width: 100%;
+    max-width: 500px;
+
+    font-family: Arial, Helvetica, sans-serif;
+
+    font-size: 14px;
+    font-weight: 400;
+
+    line-height: 1.5;
+
+    color: #555;
+
+    text-align: center;
+}
+/* =========================================================
+   CONTENT
+========================================================= */
+
+.showcase-content {
+  width: 100%;
+
+  position: relative;
+}
+
+
+/* =========================================================
+   CARD SLIDER
+========================================================= */
+
+.developer-slider {
+  width: 100%;
+
+  display: flex;
+
+  gap: 28px;
+
+  overflow-x: auto;
+  overflow-y: hidden;
+
+  scroll-behavior: smooth;
+
+  scrollbar-width: none;
+
+  -ms-overflow-style: none;
+
+  scroll-snap-type: x mandatory;
+}
+
+.developer-slider::-webkit-scrollbar {
+  display: none;
+}
+
+
+/* =========================================================
+   CARD
+========================================================= */
+
+.developer-card {
+  position: relative;
+
+  flex: 0 0 calc(
+    (100% - 84px) / 4
+  );
+
+  height: 520px;
+
+  min-width: 0;
+
+  border-radius: 10px;
+
+  overflow: hidden;
+
+  background: #171717;
+
+  scroll-snap-align: start;
+}
+
+
+/* =========================================================
+   IMAGE
+========================================================= */
+
+.developer-image {
+  position: absolute;
+
+  inset: 0;
+
+  width: 100%;
+  height: 100%;
+
+  overflow: hidden;
+}
+
+.developer-image img {
+  width: 100%;
+  height: 100%;
+
+  display: block;
+
+  object-fit: cover;
+
+  transition:
+    transform 0.7s
+    cubic-bezier(
+      0.2,
+      0.8,
+      0.2,
+      1
+    );
+}
+
+
+/* =========================================================
+   IMAGE HOVER
+========================================================= */
+
+.developer-card:hover
+.developer-image img {
+  transform: scale(1.06);
+}
+
+
+/* =========================================================
+   IMAGE OVERLAY
+========================================================= */
+
+.developer-image-overlay {
+  position: absolute;
+
+  inset: 0;
+
+  background:
+    linear-gradient(
+      to bottom,
+      rgba(0, 0, 0, 0.02) 15%,
+      rgba(0, 0, 0, 0.12) 40%,
+      rgba(0, 0, 0, 0.82) 100%
+    );
+}
+
+
+/* =========================================================
+   CARD CONTENT
+========================================================= */
+
+.developer-card-content {
+  position: absolute;
+
+  left: 30px;
+  right: 30px;
+  bottom: 28px;
+
+  z-index: 5;
+
+  color: #ffffff;
+}
+
+.developer-card-content h3 {
+  margin: 0 0 10px;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 20px;
+
+  line-height: 1.1;
+
+  font-weight: 600;
+
+  letter-spacing: -0.8px;
+
+  color: #ffffff;
+}
+
+.developer-card-content p {
+  margin: 0;
+
+  max-width: 360px;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 14px;
+
+  line-height: 1.45;
+
+  color: rgba(
+    255,
+    255,
+    255,
+    0.88
+  );
+}
+
+
+/* =========================================================
+   CONTROLS
+   IMPORTANT:
+   These are BELOW the images
+========================================================= */
+
+.showcase-controls {
+  width: 100%;
+  position: relative;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  margin-top: 22px;
+  min-height: 40px;
+}
+
+
+/* =========================================================
+   PAGINATION DOTS
+========================================================= */
+
+
+.showcase-dots {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  gap: 10px;
+
+  height: 40px;
+}
+
+
+.dot {
+  width: 5px;
+  height: 5px;
+
+  padding: 0;
+
+  border: 0;
+  border-radius: 50%;
+
+  background: #999999;
+
+  display: block;
+
+  cursor: pointer;
+
+  transition:
+    width 0.3s ease,
+    background 0.3s ease,
+    border-radius 0.3s ease;
+}
+
+
+/* ACTIVE DOT */
+
+.dot.active {
+  width: 40px;
+  height: 5px;
+
+  border-radius: 10px;
+
+  background: #999999;
+}
+
+
+/* =========================================================
+   ARROWS - STAY ON RIGHT
+========================================================= */
+
+.showcase-navi {
+  position: absolute;
+
+  right: 0;
+
+  top: 50%;
+
+  transform: translateY(-50%);
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 10px;
+}
+
+
+
+/* =========================================================
+   ARROW BUTTON
+========================================================= */
+
+.showcase-arrow {
+  width: 40px;
+  height: 40px;
+
+  padding: 0;
+
+  border-radius: 50%;
+
+  border: 1px solid #dedede;
+
+  background: #ffffff;
+
+  color: #111111;
+
+  font-family:
+    Arial,
+    Helvetica,
+    sans-serif;
+
+  font-size: 25px;
+
+  font-weight: 300;
+
+  line-height: 1;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+  cursor: pointer;
+
+  transition:
+    background 0.25s ease,
+    border-color 0.25s ease,
+    color 0.25s ease,
+    transform 0.25s ease;
+}
+
+
+/* ================================================
+   BUTTON HOVER
+===================================================== */
+
+.showcase-arrow:hover:not(:disabled) {
+  background: #f5f5f5;
+
+  border-color: #111111;
+
+  color: #111111;
+
+  transform: scale(1.05);
+}
+
+
+/* =========================================================
+   BUTTON ACTIVE
+========================================================= */
+
+.showcase-arrow:active:not(:disabled) {
+  transform: scale(0.95);
+}
+
+
+/* =========================================================
+   DISABLED BUTTON
+========================================================= */
+
+.showcase-arrow:disabled {
+  opacity: 0.35;
+
+  cursor: default;
+
+  transform: none;
+}
+
+
+/* =========================================================
+   TABLET
+========================================================= */
+
+@media (max-width: 1200px) {
+
+  .developer-showcase {
+    padding-left: 35px;
+    padding-right: 35px;
+  }
+
+  .showcase-header {
+    column-gap: 50px;
+  }
+
+  .developer-card {
+    flex: 0 0 calc(
+      (100% - 56px) / 3
+    );
+
+    height: 500px;
+  }
+}
+
+
+/* =========================================================
+   TABLET SMALL
+========================================================= */
+
+@media (max-width: 900px) {
+
+  .showcase-header {
+    grid-template-columns: 1fr;
+
+    row-gap: 25px;
+
+    margin-bottom: 50px;
+  }
+
+  .showcase-description p {
+    max-width: 700px;
+  }
+
+  .developer-card {
+    flex: 0 0 calc(
+      (100% - 28px) / 2
+    );
+
+    height: 480px;
+  }
+}
+
+
+/* =========================================================
+   MOBILE
+========================================================= */
+
+@media (max-width: 768px) {
+
+  .developer-showcase {
+    padding: 80px 20px 90px;
+  }
+
+
+  /* HEADER */
+
+  .showcase-header {
+    grid-template-columns: 1fr;
+
+    row-gap: 25px;
+
+    margin-bottom: 45px;
+  }
+
+  .showcase-heading h2 {
+    font-size: 24px;
+
+    line-height: 1;
+
+    letter-spacing: -2px;
+  }
+
+  .showcase-description p {
+    font-size: 17px;
+
+    line-height: 1.45;
+  }
+
+
+  /* SLIDER */
+
+  .developer-slider {
+    gap: 18px;
+
+    scroll-snap-type: x mandatory;
+  }
+
+
+  /* CARD */
+
+  .developer-card {
+    flex: 0 0 82%;
+
+    height: 450px;
+
+    scroll-snap-align: start;
+  }
+
+
+  /* CONTROLS */
+
+  .showcase-controls {
+    margin-top: 18px;
+  }
+
+
+  /* DOTS */
+
+  .showcase-dots {
+    gap: 8px;
+  }
+
+
+  /* ARROWS */
+
+  .showcase-arrow {
+    width: 40px;
+    height: 40px;
+
+    font-size: 23px;
+  }
+}
+
+
+/* =========================================================
+   SMALL MOBILE
+========================================================= */
+
+@media (max-width: 480px) {
+
+  .developer-showcase {
+    padding: 70px 16px 80px;
+  }
+
+  .showcase-heading h2 {
+    font-size: 37px;
+
+    letter-spacing: -1.8px;
+  }
+
+  .showcase-description p {
+    font-size: 16px;
+  }
+
+  .developer-slider {
+    gap: 16px;
+  }
+
+  .developer-card {
+    flex: 0 0 88%;
+
+    height: 420px;
+  }
+
+  .developer-card-content {
+    left: 22px;
+
+    right: 22px;
+
+    bottom: 22px;
+  }
+
+  .developer-card-content h3 {
+    font-size: 24px;
+  }
+
+  .developer-card-content p {
+    font-size: 13px;
+  }
+
+  .showcase-controls {
+    margin-top: 16px;
+  }
+
+  .showcase-arrow {
+    width: 38px;
+    height: 38px;
+
+    font-size: 22px;
+  }
+
+  .dot.active {
+    width: 32px;
+  }
+}

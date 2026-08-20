@@ -1,0 +1,464 @@
+/* =========================================================
+   MAIN SECTION
+========================================================= */
+
+.developer-search {
+    width: 100%;
+    padding: 100px 50px 110px;
+    background: #ffffff;
+    text-align: center;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.developer-search-heading {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.developer-search-heading h4 {
+    margin: 0;
+
+    font-family:
+        Georgia,
+        "Times New Roman",
+        serif;
+
+    font-size: clamp(
+        42px,
+        5vw,
+        66px
+    );
+
+    font-weight: 400;
+
+    line-height: 1.1;
+
+    letter-spacing: -1.5px;
+
+    color: #111111;
+}
+
+
+/* =========================================================
+   SEARCH FORM
+========================================================= */
+
+.developer-search-form {
+    width: min(
+        650px,
+        90%
+    );
+
+    height: 58px;
+
+    margin: 42px auto 0;
+
+    display: flex;
+
+    align-items: center;
+
+    border: 1px solid #222222;
+
+    border-radius: 40px;
+
+    background: #ffffff;
+
+    overflow: hidden;
+
+    transition:
+        box-shadow 0.3s ease,
+        border-color 0.3s ease;
+}
+
+
+/* =========================================================
+   SEARCH INPUT
+========================================================= */
+
+.developer-search-form input {
+    flex: 1;
+
+    height: 100%;
+
+    border: none;
+
+    outline: none;
+
+    padding:
+        0
+        24px;
+
+    background: transparent;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 15px;
+
+    color: #111111;
+}
+
+
+/* =========================================================
+   PLACEHOLDER
+========================================================= */
+
+.developer-search-form input::placeholder {
+    color: #777777;
+}
+
+
+/* =========================================================
+   SEARCH BUTTON
+========================================================= */
+
+.developer-search-form button {
+    width: 58px;
+
+    height: 58px;
+
+    border: none;
+
+    background: #111111;
+
+    color: #ffffff;
+
+    border-radius: 50%;
+
+    margin-right: -1px;
+
+    display: flex;
+
+    justify-content: center;
+
+    align-items: center;
+
+    cursor: pointer;
+
+    transition:
+        transform 0.3s ease,
+        background 0.3s ease;
+}
+
+
+/* =========================================================
+   SEARCH ICON
+========================================================= */
+
+.developer-search-form button span {
+    font-size: 24px;
+
+    line-height: 1;
+}
+
+
+/* =========================================================
+   BUTTON HOVER
+========================================================= */
+
+.developer-search-form button:hover {
+    transform: scale(0.92);
+}
+
+
+/* =========================================================
+   FORM FOCUS
+========================================================= */
+
+.developer-search-form:focus-within {
+    border-color: #111111;
+
+    box-shadow:
+        0 8px 30px
+        rgba(
+            0,
+            0,
+            0,
+            0.08
+        );
+}
+
+
+/* =========================================================
+   BOTTOM CONTENT
+========================================================= */
+
+.developer-search-bottom {
+    margin-top: 28px;
+}
+
+.developer-search-bottom p {
+    margin: 0;
+
+    font-family:
+        Arial,
+        Helvetica,
+        sans-serif;
+
+    font-size: 15px;
+
+    color: #666666;
+}
+
+
+/* =========================================================
+   LINK BUTTON
+========================================================= */
+
+.developer-search-bottom button {
+    margin-left: 5px;
+
+    padding: 0;
+
+    border: none;
+
+    background: transparent;
+
+    color: #111111;
+
+    font-family: inherit;
+
+    font-size: inherit;
+
+    font-weight: 500;
+
+    cursor: pointer;
+
+    text-decoration: underline;
+
+    text-underline-offset: 4px;
+
+    transition:
+        opacity 0.3s ease;
+}
+
+.developer-search-bottom button:hover {
+    opacity: 0.55;
+}
+
+
+/* =========================================================
+   1024px
+========================================================= */
+/* =========================================================
+   1024px — LAPTOP / SMALL DESKTOP
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .developer-search {
+        padding: 80px 35px 90px;
+    }
+
+    .developer-search-heading h4 {
+        font-size: 45px;
+        line-height: 1.1;
+    }
+
+    .developer-search-form {
+        width: min(620px, 90%);
+        height: 58px;
+
+        margin-top: 35px;
+    }
+
+    .developer-search-form input {
+        font-size: 15px;
+        padding: 0 22px;
+    }
+
+    .developer-search-form button {
+        width: 58px;
+        height: 58px;
+    }
+
+    .developer-search-bottom {
+        margin-top: 25px;
+    }
+
+}
+
+
+/* =========================================================
+   768px — TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .developer-search {
+        padding: 70px 25px 75px;
+    }
+
+
+    /* HEADING */
+
+    .developer-search-heading h4 {
+        font-size: 38px;
+
+        line-height: 1.12;
+
+        letter-spacing: -1px;
+
+        max-width: 650px;
+    }
+
+
+    /* SEARCH FORM */
+
+    .developer-search-form {
+        width: 100%;
+
+        max-width: 600px;
+
+        height: 54px;
+
+        margin-top: 30px;
+    }
+
+
+    /* INPUT */
+
+    .developer-search-form input {
+        padding: 0 20px;
+
+        font-size: 14px;
+    }
+
+
+    /* BUTTON */
+
+    .developer-search-form button {
+        width: 54px;
+
+        height: 54px;
+
+        flex-shrink: 0;
+    }
+
+
+    /* ICON */
+
+    .developer-search-form button span {
+        font-size: 22px;
+    }
+
+
+    /* BOTTOM */
+
+    .developer-search-bottom {
+        margin-top: 24px;
+    }
+
+    .developer-search-bottom p {
+        font-size: 14px;
+
+        line-height: 1.5;
+    }
+
+}
+
+
+/* =========================================================
+   425px — MOBILE
+========================================================= */
+
+@media (max-width: 425px) {
+
+    .developer-search {
+        width: 100%;
+
+        padding: 55px 16px 60px;
+    }
+
+
+    /* HEADING */
+
+    .developer-search-heading {
+        width: 100%;
+    }
+
+    .developer-search-heading h4 {
+        width: 100%;
+
+        font-size: 30px;
+
+        line-height: 1.15;
+
+        letter-spacing: -0.8px;
+    }
+
+
+    /* SEARCH FORM */
+
+    .developer-search-form {
+        width: 100%;
+
+        height: 50px;
+
+        margin-top: 25px;
+
+        border-radius: 30px;
+    }
+
+
+    /* INPUT */
+
+    .developer-search-form input {
+        min-width: 0;
+
+        padding: 0 16px;
+
+        font-size: 13px;
+    }
+
+
+    .developer-search-form input::placeholder {
+        font-size: 13px;
+    }
+
+
+    /* BUTTON */
+
+    .developer-search-form button {
+        width: 50px;
+
+        height: 50px;
+
+        flex-shrink: 0;
+    }
+
+
+    /* ICON */
+
+    .developer-search-form button span {
+        font-size: 20px;
+    }
+
+
+    /* BOTTOM TEXT */
+
+    .developer-search-bottom {
+        margin-top: 22px;
+
+        padding: 0 5px;
+    }
+
+    .developer-search-bottom p {
+        font-size: 13px;
+
+        line-height: 1.5;
+    }
+
+
+    .developer-search-bottom button {
+        margin-left: 3px;
+    }
+
+}

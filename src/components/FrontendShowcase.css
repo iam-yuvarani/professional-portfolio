@@ -1,0 +1,680 @@
+/* =========================
+   MAIN SECTION
+========================= */
+
+.frontend-showcase {
+    position: relative;
+
+    width: 100%;
+
+    min-height: 300px;
+
+    margin: 0;
+
+    padding: 60px 0;
+
+    /* Important */
+    isolation: isolate;
+    background: white;
+}
+
+
+/* =========================
+   HEADING
+========================= */
+
+.showcase-heading {
+    position: relative;
+
+    z-index: 10;
+
+    text-align: center;
+
+    margin-bottom: 35px;
+}
+
+.showcase-heading h4 {
+    margin: 0;
+
+    font-size: 14px;
+
+    letter-spacing: 3px;
+
+    font-weight: 500;
+}
+
+.showcase-heading p {
+    margin-top: 12px;
+
+    font-size: 16px;
+
+    color: #666;
+}
+
+
+/* =========================
+   NAVIGATION
+   ABOVE THE IMAGES
+========================= */
+.showcase-navigation {
+    position: absolute;
+
+    top: 120px;
+    left: 0;
+
+    width: 100%;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 0 20px;
+    margin: 0;
+
+    /* ONLY CHANGE: lift text above image */
+    z-index: 99999;
+
+    pointer-events: none;
+}
+
+
+/* =========================
+   BUTTON
+========================= */
+
+.showcase-item {
+    position: relative;
+
+    border: 1px solid transparent;
+    background: transparent;
+    color: #222;
+
+    padding: 11px 18px;
+
+    border-radius: 30px;
+
+    cursor: pointer;
+
+    display: flex;
+    align-items: center;
+
+    gap: 7px;
+
+    font-family: inherit;
+
+    pointer-events: auto;
+
+    /* lift each text/button above image */
+    z-index: 99999;
+
+    transition:
+        background 0.3s ease,
+        transform 0.3s ease;
+}
+
+/* =========================
+   HOVER
+========================= */
+
+.showcase-item:hover {
+    background: #eeeeee;
+
+    transform: translateY(-2px);
+}
+
+
+/* =========================
+   ACTIVE BUTTON
+========================= */
+
+.showcase-item.active {
+    position: relative;
+
+    z-index: 102;
+
+    background: #111;
+
+    color: #fff;
+}
+
+
+/* =========================
+   NUMBER
+========================= */
+
+.showcase-number {
+    font-size: 10px;
+
+    opacity: 0.5;
+}
+
+
+/* =========================
+   TITLE
+========================= */
+
+.showcase-title {
+    font-size: 14px;
+
+    letter-spacing: 1px;
+}
+
+
+/* =========================
+   CAROUSEL CONTAINER
+========================= */
+
+.showcase-pic-container {
+    position: relative;
+
+    width: 100%;
+
+    overflow: hidden;
+
+    padding: 50px 0 40px;
+
+    /*
+       IMPORTANT:
+       Carousel stays below navigation
+    */
+    z-index: 0;
+}
+
+
+/* =========================
+   TRACK
+========================= */
+
+.showcase-pic-track {
+    display: flex;
+
+    align-items: center;
+
+    gap: 24px;
+
+    width: max-content;
+
+    margin-left: 0;
+
+    /*
+       No z-index here.
+       This is important because
+       transform creates stacking context.
+    */
+}
+
+
+/* =========================
+   SMOOTH MOVEMENT
+========================= */
+
+.showcase-pic-track.smooth {
+    transition:
+        transform 1.5s cubic-bezier(
+            0.65,
+            0,
+            0.35,
+            1
+        );
+}
+
+
+/* =========================
+   IMAGE CARD
+========================= */
+
+.showcase-pic-slide {
+    width: 32vw;
+
+    min-width: 32vw;
+
+    height: 420px;
+
+    overflow: hidden;
+
+    border-radius: 20px;
+
+    flex-shrink: 0;
+
+    opacity: 0.5;
+
+    transform: scale(0.82);
+
+    /*
+       Do NOT use z-index here
+    */
+
+    transition:
+        transform 1.5s ease,
+        opacity 1.5s ease;
+}
+
+
+/* =========================
+   CENTER IMAGE
+========================= */
+
+.showcase-pic-slide.center-pic {
+    opacity: 1;
+
+    transform: scale(1);
+}
+
+
+/* =========================
+   IMAGE
+========================= */
+
+.showcase-pic-slide img {
+    width: 100%;
+
+    height: 100%;
+
+    display: block;
+
+    object-position: center;
+
+    margin: 0;
+
+    padding: 0;
+}
+/* =========================================================
+   1024px — TABLET / SMALL LAPTOP
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .frontend-showcase {
+        padding: 55px 0 65px;
+    }
+
+    /* HEADING */
+
+    .showcase-heading {
+        margin-bottom: 30px;
+        padding: 0 25px;
+    }
+
+    .showcase-heading h4 {
+        font-size: 14px;
+        letter-spacing: 2.5px;
+    }
+
+    .showcase-heading p {
+        font-size: 15px;
+    }
+
+    /* NAVIGATION */
+
+    .showcase-navigation {
+        top: 112px;
+
+        gap: 6px;
+
+        padding: 0 15px;
+    }
+
+    .showcase-item {
+        padding: 10px 15px;
+    }
+
+    .showcase-title {
+        font-size: 13px;
+    }
+
+    .showcase-number {
+        font-size: 9px;
+    }
+
+    /* CAROUSEL */
+
+    .showcase-pic-container {
+        padding: 45px 0 35px;
+    }
+
+    .showcase-pic-track {
+        gap: 20px;
+        margin-top: 5px;
+    }
+
+    .showcase-pic-slide {
+        width: 38vw;
+        min-width: 38vw;
+
+        height: 340px;
+
+        border-radius: 18px;
+    }
+
+}
+
+
+/* =========================================================
+   768px — TABLET
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .frontend-showcase {
+        padding: 50px 0 60px;
+    }
+
+    /* HEADING */
+
+    .showcase-heading {
+        padding: 0 20px;
+        margin-bottom: 28px;
+    }
+
+    .showcase-heading h4 {
+        font-size: 13px;
+        letter-spacing: 2px;
+    }
+
+    .showcase-heading p {
+        margin-top: 10px;
+
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+
+    /* NAVIGATION */
+
+    .showcase-navigation {
+        position: absolute;
+
+        top: 108px;
+
+        left: 0;
+
+        width: 100%;
+
+        padding: 0 12px;
+
+        display: flex;
+
+        justify-content: center;
+
+        align-items: center;
+
+        gap: 4px;
+
+        flex-wrap: wrap;
+
+        z-index: 99999;
+    }
+
+    .showcase-item {
+        padding: 8px 11px;
+
+        gap: 5px;
+
+        border-radius: 25px;
+    }
+
+    .showcase-number {
+        font-size: 9px;
+    }
+
+    .showcase-title {
+        font-size: 12px;
+
+        letter-spacing: 0.7px;
+    }
+
+
+    /* CAROUSEL */
+
+    .showcase-pic-container {
+        padding: 45px 0 30px;
+    }
+
+    .showcase-pic-track {
+        gap: 18px;
+        margin-top:10px;
+       
+    }
+
+    .showcase-pic-slide {
+
+        width: 55vw;
+
+        min-width: 55vw;
+
+        height: 300px;
+
+        border-radius: 16px;
+
+        transform: scale(0.84);
+    }
+
+    .showcase-pic-slide.center-pic {
+        transform: scale(1);
+    }
+
+}
+/* =========================================================
+   425px — MOBILE
+========================================================= */
+
+@media screen and (max-width: 425px) {
+
+    /* =========================
+       MAIN SECTION
+    ========================= */
+
+    .frontend-showcase {
+        width: 100%;
+        min-height: auto;
+
+        padding: 40px 0 45px;
+
+        overflow: hidden;
+    }
+
+
+    /* =========================
+       HEADING
+    ========================= */
+
+    .showcase-heading {
+        width: 100%;
+
+        padding: 0 15px;
+
+        margin: 0 0 20px;
+
+        text-align: center;
+    }
+
+    .showcase-heading h4 {
+        margin: 0;
+
+        font-size: 11px;
+
+        letter-spacing: 1.5px;
+
+        line-height: 1.3;
+    }
+
+    .showcase-heading p {
+        margin: 8px 0 0;
+
+        font-size: 12px;
+
+        line-height: 1.5;
+
+        color: #666;
+        padding : 10px;
+    }
+
+
+    /* =========================
+       NAVIGATION
+    ========================= */
+
+    .showcase-navigation {
+        position: relative;
+
+        top: auto;
+        left: auto;
+
+        width: 100%;
+
+        padding: 0 8px;
+
+        margin: 0 0 20px;
+
+        display: flex;
+
+        justify-content: center;
+        align-items: center;
+
+        flex-wrap: wrap;
+
+        gap: 4px;
+
+        z-index: 99999;
+
+        pointer-events: auto;
+    }
+
+
+    /* =========================
+       NAVIGATION BUTTON
+    ========================= */
+
+    .showcase-item {
+        padding: 6px 8px;
+
+        gap: 3px;
+
+        border-radius: 20px;
+
+        font-size: 9px;
+    }
+
+    .showcase-number {
+        font-size: 7px;
+    }
+
+    .showcase-title {
+        font-size: 9px;
+
+        letter-spacing: 0.3px;
+    }
+
+
+    /* =========================
+       CAROUSEL WINDOW
+    ========================= */
+
+    .showcase-pic-container {
+        position: relative;
+
+        width: 100%;
+
+        height: 205px;
+
+        padding: 0;
+
+        margin: 0;
+
+        overflow: hidden;
+
+        z-index: 0;
+    }
+
+
+    /* =========================
+       TRACK
+    ========================= */
+
+    .showcase-pic-track {
+        display: flex;
+
+        align-items: center;
+
+        gap: 0;
+
+        width: max-content;
+
+
+       
+    }
+
+
+    /* =========================
+       ONE FULL MOBILE IMAGE
+    ========================= */
+
+    .showcase-pic-slide {
+        width: 100vw;
+
+        min-width: 100vw;
+        max-width: 100vw;
+
+        height: 200px;
+
+        flex: 0 0 100vw;
+
+        margin: 0;
+        padding: 0;
+
+        border-radius: 14px;
+
+        overflow: hidden;
+
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+
+    /* =========================
+       CENTER IMAGE
+    ========================= */
+
+    .showcase-pic-slide.center-pic {
+        opacity: 1;
+
+        transform: scale(1);
+    }
+
+
+    /* =========================
+       IMAGE
+    ========================= */
+
+    .showcase-pic-slide img {
+        width: 100%;
+
+        height: 100%;
+
+        display: block;
+
+        margin: 0;
+        padding: 0;
+
+        object-fit: cover;
+
+        object-position: center;
+    }
+
+
+    /* =========================
+       SMOOTH SLIDE
+    ========================= */
+
+    .showcase-pic-track.smooth {
+        transition:
+            transform 1.5s cubic-bezier(
+                0.65,
+                0,
+                0.35,
+                1
+            );
+    }
+
+}

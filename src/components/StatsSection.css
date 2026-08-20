@@ -1,0 +1,256 @@
+/* =========================================================
+   STATS SECTION
+========================================================= */
+
+.stats-section {
+    width: 100%;
+
+    background: #000000;
+
+    color: #ffffff;
+
+    padding: 45px 8%;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   HEADING
+========================================================= */
+
+.stats-section h4 {
+    margin: 0 auto 35px;
+
+    font-size: 16px;
+
+    font-weight: 400;
+
+    color: #aaaaaa;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   STATS CONTAINER
+========================================================= */
+
+.stats-container {
+    width: 80%;
+
+    max-width: 900px;
+
+    margin: 0 auto;
+
+    display: flex;
+
+    justify-content: space-between;
+
+    align-items: center;
+
+    gap: 100px;
+}
+
+
+/* =========================================================
+   STAT ITEM
+========================================================= */
+
+.stat-item {
+    flex: 1;
+
+    min-width: 0;
+
+    text-align: center;
+}
+
+
+/* =========================================================
+   NUMBER
+========================================================= */
+
+.stat-number {
+    font-size: 48px;
+
+    font-weight: 500;
+
+    line-height: 1.1;
+
+    white-space: nowrap;
+}
+
+
+/* =========================================================
+   DESCRIPTION
+========================================================= */
+
+.stat-item p {
+    margin: 8px 0 0;
+
+    font-size: 14px;
+
+    color: #888888;
+
+    line-height: 1.4;
+}
+
+
+/* =========================================================
+   1024px
+========================================================= */
+
+@media (max-width: 1024px) {
+
+    .stats-section {
+        padding: 42px 6%;
+    }
+
+
+    .stats-section h4 {
+        margin-bottom: 30px;
+
+        font-size: 15px;
+    }
+
+
+    .stats-container {
+        width: 90%;
+
+        gap: 60px;
+    }
+
+
+    .stat-number {
+        font-size: 44px;
+    }
+
+
+    .stat-item p {
+        font-size: 13px;
+    }
+
+}
+
+
+/* =========================================================
+   768px
+========================================================= */
+
+@media (max-width: 768px) {
+
+    .stats-section {
+        padding: 40px 5%;
+    }
+
+
+    .stats-section h4 {
+        margin-bottom: 28px;
+
+        font-size: 14px;
+    }
+
+
+    .stats-container {
+        width: 100%;
+
+        gap: 35px;
+    }
+
+
+    .stat-number {
+        font-size: 38px;
+    }
+
+
+    .stat-item p {
+        margin-top: 6px;
+
+        font-size: 12px;
+    }
+
+}
+
+/* =========================================================
+   425px — VERTICAL STATS
+========================================================= */
+
+@media (max-width: 425px) {
+
+    .stats-section {
+        width: 100%;
+        padding: 35px 20px;
+    }
+
+    .stats-section h4 {
+        margin-bottom: 30px;
+
+        font-size: 13px;
+        line-height: 1.5;
+
+        text-align: center;
+    }
+
+    .stats-container {
+        width: 100%;
+
+        display: flex;
+        flex-direction: column;
+
+        justify-content: center;
+        align-items: center;
+
+        gap: 28px;
+    }
+
+    .stat-item {
+        width: 100%;
+
+        text-align: center;
+    }
+
+    .stat-number {
+        font-size: 32px;
+        line-height: 1.1;
+    }
+
+    .stat-item p {
+        margin-top: 6px;
+
+        font-size: 12px;
+        line-height: 1.4;
+    }
+}
+
+
+/* =========================================================
+   360px — VERTICAL STATS
+========================================================= */
+
+@media (max-width: 360px) {
+
+    .stats-section {
+        padding: 30px 15px;
+    }
+
+    .stats-section h4 {
+        font-size: 12px;
+        margin-bottom: 25px;
+    }
+
+    .stats-container {
+        gap: 25px;
+    }
+
+    .stat-item {
+        width: 100%;
+    }
+
+    .stat-number {
+        font-size: 28px;
+    }
+
+    .stat-item p {
+        font-size: 11px;
+    }
+}
