@@ -2,50 +2,45 @@
 import { useEffect, useState } from "react";
 import "./WebDeveloperShowcase.css";
 
-import web1 from "../assets/web1.jpeg";
+import web1 from "../assets/web1.png";
 import web2 from "../assets/web2.png";
 import web3 from "../assets/web3.png";
-import web4 from "../assets/web4.jpeg";
-import web5 from "../assets/web5.png";
-import web6 from "../assets/web6.png";
+import web4 from "../assets/web4.png";
+import web5 from "../assets/web5.jpeg";
+
 
 const skillflowItems = [
   {
     number: "01",
-    title: "CREATING",
-    description: "This can focus on your creative side rather than programming.",
+    title: "E-COMMERCE WEBSITE",
+    description: "A modern e-commerce website offering seamless product browsing, smart filtering, wishlist.",
     image: web1,
   },
   {
     number: "02",
-    title: "RESPONSIVE",
-    description: "Beautiful experiences on every screen.",
+    title: "PORTFOLIO",
+    description: "Creating, learning, and building something better every day.",
     image: web2,
   },
   {
     number: "03",
-    title: "PERFORMANCE",
-    description: "Fast and smooth websites that feel effortless.",
+    title: "BIRTHDAY WISHES",
+    description: "Stay blessed always!",
     image: web3,
   },
   {
     number: "04",
-    title: "CHALLENGE",
-    description: "Every problem is an opportunity to learn.N",
+    title: "REGISTRATION SYSTEM",
+    description: "A smarter way to register and manage student records.",
     image: web4,
   },
   {
     number: "05",
-    title: "INTERACTION",
-    description: "Thoughtful motion that brings interfaces to life.",
+    title: "EVENT WEBSITE",
+    description: "Simple design, smart functionality, better experiences.",
     image: web5,
   },
-  {
-    number: "06",
-    title: "DEVELOPMENT",
-    description: "Turning ideas into polished digital experiences.",
-    image: web6,
-  },
+  
 ];
 
 const skillflowLoop = [
@@ -92,7 +87,7 @@ function WebDeveloperShowcase() {
   };
 
   return (
-    <section className="skillflow-area">
+    <section id="projects" className="skillflow-area">
 
       {/* HEADER */}
 
@@ -100,14 +95,14 @@ function WebDeveloperShowcase() {
 
         <div className="skillflow-heading">
           <h2>
-           Learning Today. Building Tomorrow.
+           PROJECTS..!
           </h2>
         </div>
 
         <div className="skillflow-summary">
 
           <p>
-           I’m focused on building modern, responsive experiences while continuously expanding my skills in technology and development.
+          Learning Today. Building Tomorrow.
 
           </p>
 
@@ -157,7 +152,7 @@ function WebDeveloperShowcase() {
                 className="skillflow-image"
               />
 
-              <div className="skillflow-overlay"></div>
+              
 
               <div className="skillflow-details">
 

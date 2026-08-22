@@ -4,7 +4,7 @@
 
 .developer-showcase {
   width: 100%;
-  padding: 10px 50px ;
+  padding: 5px 50px ;
   background: #ffffff;
   overflow: hidden;
 }
@@ -14,8 +14,8 @@
 ========================================================= */
 .web-showcase-header {
     width: 100%;
-    padding: 20px;
-    margin:  0   ;
+    padding: 5px;
+   margin:0;
 
     display: flex;
     justify-content: center;
@@ -53,7 +53,7 @@
     font-size: 39px;
     font-weight: 200;
 
-   padding: 10px;
+   padding: 5px;
 
     color: #111;
 
@@ -477,7 +477,7 @@
 
     row-gap: 25px;
 
-    margin-bottom: 50px;
+    margin-bottom: 30px;
   }
 
   .showcase-description p {
@@ -501,7 +501,7 @@
 @media (max-width: 768px) {
 
   .developer-showcase {
-    padding: 80px 20px 90px;
+    padding: 50px 20px 90px;
   }
 
 
@@ -582,11 +582,12 @@
 @media (max-width: 480px) {
 
   .developer-showcase {
-    padding: 70px 16px 80px;
+    padding: 30px 16px 80px;
   }
 
   .showcase-heading h2 {
     font-size: 37px;
+    
 
     letter-spacing: -1.8px;
   }

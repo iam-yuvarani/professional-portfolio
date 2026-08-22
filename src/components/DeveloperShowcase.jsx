@@ -162,7 +162,7 @@ function DeveloperShowcase() {
   };
 
   return (
-    <section className="developer-showcase">
+    <section id="skill" className="developer-showcase">
 
       {/* ================= HEADER ================= */}
 <div className="web-showcase-header">
@@ -170,12 +170,12 @@ function DeveloperShowcase() {
     <div className="web-showcase-heading">
 
         <h2>
-            A Little About Me..!
+            SKILL SET..!
         </h2>
 
         <p>
             I’m a curious developer who enjoys turning ideas into meaningful digital experiences. I’m constantly learning, experimenting with technology, and improving my skills through every project I build.
-        </p>
+        </p><br></br>
 
     </div>
 

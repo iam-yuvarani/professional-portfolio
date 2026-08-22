@@ -46,23 +46,23 @@ function Navbar() {
             <div className={`navbar-links ${menuOpen ? "menu-open" : ""}`}>
 
                 <a href="#home" onClick={closeMenu}>
-                    Home
+                    HOME
                 </a>
 
                 <a href="#about" onClick={closeMenu}>
-                    About
+                    ABOUT
                 </a>
 
                 <a href="#skill" onClick={closeMenu}>
-                    Skill
+                    SKILL
                 </a>
 
                 <a href="#projects" onClick={closeMenu}>
-                    Projects
+                    PROJECTS
                 </a>
 
                 <a href="#contact" onClick={closeMenu}>
-                    Contact
+                    CONTACT
                 </a>
 
             </div>

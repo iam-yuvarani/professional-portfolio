@@ -1,33 +1,28 @@
 import DriftWall from "./DriftWall";
 import "./DriftWallSection.css";
-
 const items = [
   {
-    image: "https://picsum.photos/id/1015/600/400",
-    title: "Creative Design",
+    image: "https://images.unsplash.com/photo-1498050108023-c5249f4df085?w=1600&q=85",
+    title: "Building Ideas",
   },
   {
-    image: "https://picsum.photos/id/1025/600/400",
-    title: "Modern Development",
+    image: "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=1600&q=85",
+    title: "Focused Work",
   },
   {
-    image: "https://picsum.photos/id/1039/600/400",
-    title: "Digital Experiences",
+    image: "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=1600&q=85",
+    title: "Writing Code",
   },
   {
-    image: "https://picsum.photos/id/1043/600/400",
-    title: "Responsive Web",
+    image: "https://images.unsplash.com/photo-1497366754035-f200968a6e72?w=1600&q=85",
+    title: "Creative Workspace",
   },
   {
-    image: "https://picsum.photos/id/1044/600/400",
-    title: "Smooth Interactions",
+    image: "https://images.unsplash.com/photo-1500534623283-312aade485b7?w=1600&q=85",
+    title: "Finding Inspiration",
   },
-  {
-    image: "https://picsum.photos/id/1050/600/400",
-    title: "Creative Solutions",
-  },
+ 
 ];
-
 const DriftWallSection = () => {
   return (
     <section className="drift-wall-section">

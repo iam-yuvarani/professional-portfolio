@@ -1,6 +1,7 @@
+
 .skillflow-area {
     width: 100%;
-    padding: 20px;
+    padding: 40px;
     background: #ffffff;
     overflow: hidden;
     position: relative;
@@ -16,7 +17,7 @@
     align-items: center;
     text-align: center;
 
-    margin-bottom: 55px;
+    margin-bottom:15px;
 }
 
 .skillflow-heading {
@@ -95,7 +96,7 @@
 
 .skillflow-track {
     display: flex;
-    align-items: stretch;
+    align-items: center;
     gap: 0;
     width: max-content;
     margin: 0;
@@ -115,12 +116,14 @@
     flex-shrink: 0;
     overflow: hidden;
     border-radius: 0;
-    background: #111111;
+    display: flex;
+    align-items: center;
+    justify-content: center;
 }
 
 .skillflow-image {
-    width: 100%;
-    height: 100%;
+    width: 50%;
+    height: 85%;
     display: block;
     object-fit: fill;
     object-position: center;
@@ -128,30 +131,20 @@
     padding: 0;
     transition: transform 0.8s cubic-bezier(0.2, 0.8, 0.2, 1);
 }
-
 .skillflow-card:hover .skillflow-image {
     transform: scale(1.02);
 }
 
-.skillflow-overlay {
-    position: absolute;
-    inset: 0;
-    background: linear-gradient(
-        to bottom,
-        rgba(0, 0, 0, 0.02) 20%,
-        rgba(0, 0, 0, 0.08) 45%,
-        rgba(0, 0, 0, 0.78) 100%
-    );
-    pointer-events: none;
-}
+
 
 .skillflow-details {
     position: absolute;
     left: 60px;
-    right: 60px;
-    bottom: 35px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 300px;
+    color: #111111;
     z-index: 5;
-    color: #ffffff;
 }
 
 .skillflow-number {
@@ -166,16 +159,16 @@
     font-size: 38px;
     font-weight: 500;
     letter-spacing: -1px;
-    color: #ffffff;
+    color: #111111;
 }
 
 .skillflow-description {
-    max-width: 500px;
+    max-width: 350px;
     margin: 0;
     font-family: Arial, Helvetica, sans-serif;
     font-size: 16px;
     line-height: 1.45;
-    color: rgba(255, 255, 255, 0.88);
+    color: #111111;
 }
 
 .skillflow-controls {
@@ -248,29 +241,51 @@
     .skillflow-card {
         width: 100vw;
         min-width: 100vw;
-        aspect-ratio: 3.2 / 1;
+        height: auto;
+        aspect-ratio: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .skillflow-image {
+        width: 100%;
+        height: 450px;
+        object-fit: fill;
+        display: block;
     }
 
     .skillflow-details {
-        left: 45px;
-        right: 45px;
-        bottom: 28px;
+        position: static !important;
+        width: 100% !important;
+        padding: 20px 35px 10px !important;
+        margin: 0 !important;
+        transform: none !important;
+        color: #111111 !important;
+        text-align: left;
+        z-index: auto;
     }
 
     .skillflow-number {
-        font-size: 11px;
+        font-size: 12px;
+        letter-spacing: 2px;
     }
 
     .skillflow-title {
-        font-size: 32px;
         margin: 7px 0;
+        font-size: 30px;
+        line-height: 1.1;
     }
 
     .skillflow-description {
-        max-width: 450px;
+        max-width: 600px;
+        margin: 0;
         font-size: 14px;
-        line-height: 1.45;
+        line-height: 1.5;
     }
+    
 
     .skillflow-controls {
         margin-top: 15px;
@@ -317,35 +332,53 @@
         padding: 12px 21px;
         font-size: 14px;
     }
-
-    .skillflow-card {
+ .skillflow-card {
         width: 100vw;
         min-width: 100vw;
-        aspect-ratio: 2.6 / 1;
+        height: auto;
+        aspect-ratio: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .skillflow-image {
+        width: 100%;
+        height: 280px;
+        object-fit: fill;
+        display: block;
     }
 
     .skillflow-details {
-        left: 28px;
-        right: 28px;
-        bottom: 22px;
+        position: static !important;
+        width: 100% !important;
+        padding: 18px 25px 8px !important;
+        margin: 0 !important;
+        transform: none !important;
+        color: #111111 !important;
+        text-align: left;
+        z-index: auto;
     }
 
     .skillflow-number {
-        font-size: 10px;
-        letter-spacing: 1.5px;
+        font-size: 11px;
+        letter-spacing: 1.8px;
     }
 
     .skillflow-title {
-        font-size: 27px;
         margin: 6px 0;
+        font-size: 26px;
+        line-height: 1.1;
     }
 
     .skillflow-description {
-        max-width: 420px;
-        font-size: 14px;
-        line-height: 1.4;
+        max-width: 600px;
+        margin: 0;
+        font-size: 13px;
+        line-height: 1.45;
     }
-
     .skillflow-controls {
         margin-top: 14px;
     }
@@ -358,7 +391,7 @@
 @media (max-width: 425px) {
 
     .skillflow-area {
-        padding: 45px 0 40px;
+        padding: 5px 0 40px;
     }
 
     .skillflow-header {
@@ -404,30 +437,49 @@
     .skillflow-card {
         width: 100vw;
         min-width: 100vw;
-        aspect-ratio: 2 / 1;
+        height: auto;
+        aspect-ratio: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .skillflow-image {
+        width: 100%;
+        height: 280px;
+        object-fit: cover;
+        display: block;
     }
 
     .skillflow-details {
-        left: 18px;
-        right: 18px;
-        bottom: 15px;
+        position: static !important;
+        width: 100% !important;
+        padding: 15px 18px 5px !important;
+        margin: 0 !important;
+        transform: none !important;
+        color: #111111 !important;
+        text-align: left;
+        z-index: auto;
     }
 
     .skillflow-number {
-        font-size: 8px;
+        font-size: 9px;
         letter-spacing: 1.5px;
     }
 
     .skillflow-title {
-        font-size: 21px;
-        line-height: 1.1;
         margin: 4px 0;
+        font-size: 20px;
+        line-height: 1.1;
     }
 
     .skillflow-description {
-        max-width: 90%;
-        font-size: 11px;
-        line-height: 1.35;
+        max-width: 100%;
+        margin: 0;
+        font-size: 10px;
+        line-height: 1.4;
     }
 
     .skillflow-controls {
@@ -448,5 +500,55 @@
     .skillflow-dot-current {
         width: 30px;
         height: 5px;
+    }
+}
+@media (max-width: 320px) {
+
+    .skillflow-card {
+        width: 100vw;
+        min-width: 100vw;
+        height: auto;
+        aspect-ratio: auto;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: flex-start;
+        overflow: visible;
+    }
+
+    .skillflow-image {
+        width: 100%;
+        height: 230px;
+        object-fit: fill;
+        display: block;
+    }
+
+    .skillflow-details {
+        position: static !important;
+        width: 100% !important;
+        padding: 12px 15px 5px !important;
+        margin: 0 !important;
+        transform: none !important;
+        color: #111111 !important;
+        text-align: left;
+        z-index: auto;
+    }
+
+    .skillflow-number {
+        font-size: 8px;
+        letter-spacing: 1.3px;
+    }
+
+    .skillflow-title {
+        margin: 1px 0;
+        font-size: 18px;
+        line-height: 1.1;
+    }
+
+    .skillflow-description {
+        max-width: 100%;
+        margin: 0;
+        font-size: 9px;
+        line-height: 1.35;
     }
 }

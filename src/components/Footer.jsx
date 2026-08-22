@@ -53,34 +53,12 @@ function Footer() {
 
           <a href="#home">Home</a>
           <a href="#about">About</a>
-          <a href="#skills">Skills</a>
+          <a href="#skill">Skill</a>
           <a href="#projects">Projects</a>
         </div>
 
 
         {/* SERVICES */}
-        <div className="footer-column">
-          <h4>What I Creates</h4>
-
-          <a href="#Digital-Experiences">
-           Digital Experiences
-          </a>
-
-          <a href="#nteractive-Interfaces">
-           Interactive Interfaces
-          </a>
-
-          <a href="#responsive">
-            Responsive Websites
-          </a>
-
-          <a href="#Creative">
-           Creative Development
-          </a>
-        </div>
-
-
-        {/* CONNECT */}
         <div className="footer-column">
           <h4>Connect</h4>
 
@@ -100,9 +78,19 @@ function Footer() {
             GitHub
           </a>
 
-          <a href="mailto:your-email@example.com">
-            Email
-          </a>
+         
+        </div>
+
+
+        {/* CONNECT */}
+        <div  id="contact" className="footer-column">
+          <h4>Contact</h4>
+
+          <p>yuvaraniramesh27@gmail.com</p> <br></br>
+
+          <p>9342479269</p>
+
+         
         </div>
 
       </div>

@@ -4,7 +4,7 @@ import "./FrontendShowcase.css";
 import pic1 from "../assets/pic1.jpeg";
 import pic2 from "../assets/pic2.jpeg";
 import pic3 from "../assets/pic3.jpeg";
-import pic4 from "../assets/pic4.png";
+import pic4 from "../assets/pic4.jpeg";
 import pic5 from "../assets/pic5.jpeg";
 import pic6 from "../assets/pic6.jpeg";
 
@@ -165,7 +165,7 @@ function FrontendShowcase() {
 
 
   return (
-    <section className="frontend-showcase">
+    <section id="about" className="frontend-showcase">
 
       {/* =========================
           HEADING
@@ -174,7 +174,7 @@ function FrontendShowcase() {
       <div className="showcase-heading">
 
         <h4>
-          MY JOURNEY
+          A LITTLE ABOUT ME..!
         </h4>
 
         <p>

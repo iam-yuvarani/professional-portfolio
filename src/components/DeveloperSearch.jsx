@@ -21,7 +21,7 @@ function DeveloperSearch() {
 
             <div className="developer-search-heading">
                 <h4>
-                  Let’s Turn Ideas Into Reality
+                  Let’s Turn Ideas Into Reality...
                 </h4>
             </div>
 
