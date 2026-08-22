@@ -427,7 +427,7 @@
     /* CAROUSEL */
 
     .showcase-pic-container {
-        padding: 45px 0 30px;
+        padding: 75px 0 30px;
     }
 
     .showcase-pic-track {
@@ -622,7 +622,7 @@
         margin: 0;
         padding: 0;
 
-        border-radius: 14px;
+        border-radius: 4px;
 
         overflow: hidden;
 
@@ -657,7 +657,7 @@
         margin: 0;
         padding: 0;
 
-        object-fit: cover;
+        object-fit: fill;
 
         object-position: center;
     }
@@ -736,30 +736,26 @@
         transform: none;
     }
 
-    .showcase-pic-slide img {
-        width: 100%;
-        height: auto;
+    .showcase-pic-slide img { 
+    width: 100%; 
+    height: 260px;
 
-        min-width: 100%;
-        max-width: 100%;
+    min-width: 100%; 
+    max-width: 100%;
 
-        min-height: 0;
-        max-height: none;
+    min-height: 0; 
+    max-height: none;
 
-        display: block;
+    display: block;
 
-        margin: 0;
-        padding: 0;
+    margin: 0; 
+    padding: 0;
 
-        /*
-           IMPORTANT:
-           Don't crop or force the image.
-        */
-        object-fit: cover;
-        object-position: initial;
+    object-fit: fill;
+    object-position: center;
 
-        transform: none;
-    }
+    transform: none;
+}
 
     .showcase-pic-track.smooth {
         transition:
