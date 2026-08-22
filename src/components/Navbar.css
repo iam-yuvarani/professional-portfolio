@@ -110,117 +110,86 @@
     padding: 5px;
 }
 
-
-@media (max-width: 1024px) {
+/* =========================================================
+   1024px — TOGGLE
+========================================================= */
+@media screen and (max-width: 1024px) {
 
     .navbar {
         height: 75px;
-
         padding: 0 35px;
     }
 
-
     .navbar-logo {
         font-size: 19px;
-
         letter-spacing: 1.8px;
     }
 
+    /* NORMAL NAVBAR AT 1024px */
 
     .navbar-links {
+        display: flex;
+        align-items: center;
         gap: 25px;
     }
-
 
     .navbar-links a {
         font-size: 14px;
     }
 
+    /* KEEP TOGGLE HIDDEN AT 1024px */
+
+    .navbar-toggle {
+        display: none;
+    }
 }
 
+/* =========================================================
+   768px — TOGGLE
+========================================================= */
 
-
-@media (max-width: 768px) {
+@media screen and (max-width: 768px) {
 
     .navbar {
         height: 70px;
-
         padding: 0 25px;
     }
 
-
     .navbar-logo {
         font-size: 17px;
-
         letter-spacing: 1.5px;
     }
 
-
-    .navbar-links {
-        gap: 18px;
-    }
-
-
-    .navbar-links a {
-        font-size: 13px;
-    }
-
-}
-
-
-
-@media screen and (max-width: 425px) {
-
-    .navbar {
-        height: 65px;
-
-        padding: 0 16px;
-    }
-
-
-    .navbar-logo {
-        font-size: 15px;
-
-        letter-spacing: 1px;
-    }
-
-
- 
+    /* HIDE NORMAL NAVBAR */
 
     .navbar-links {
         display: none;
     }
 
-
+    /* SHOW TOGGLE */
 
     .navbar-toggle {
         display: block;
-
         position: relative;
-
         z-index: 10001;
 
         font-size: 25px;
     }
 
-
+    /* OPEN MENU */
 
     .navbar-links.menu-open {
-
         display: flex;
 
         position: absolute;
 
-        top: 65px;
-
-        left: 15px;
-
-        right: 15px;
+        top: 70px;
+        left: 25px;
+        right: 25px;
 
         flex-direction: column;
 
         align-items: center;
-
         justify-content: center;
 
         gap: 18px;
@@ -235,12 +204,11 @@
             0 10px 30px rgba(0, 0, 0, 0.35);
 
         z-index: 10000;
+
+        animation: navbarMenuOpen 0.35s ease forwards;
     }
 
-
-
     .navbar-links.menu-open a {
-
         display: block;
 
         color: white !important;
@@ -252,56 +220,164 @@
         letter-spacing: 1px;
 
         text-decoration: none;
+
+        opacity: 0;
+
+        animation: navbarLinkOpen 0.35s ease forwards;
     }
 
+    .navbar-links.menu-open a:nth-child(1) {
+        animation-delay: 0.05s;
+    }
+
+    .navbar-links.menu-open a:nth-child(2) {
+        animation-delay: 0.10s;
+    }
+
+    .navbar-links.menu-open a:nth-child(3) {
+        animation-delay: 0.15s;
+    }
+
+    .navbar-links.menu-open a:nth-child(4) {
+        animation-delay: 0.20s;
+    }
+
+    .navbar-links.menu-open a:nth-child(5) {
+        animation-delay: 0.25s;
+    }
 
     .navbar-links.menu-open a:hover {
-
         color: #c084fc !important;
-
-        transform: translateY(-1px);
+        transform: translateY(-2px);
     }
-
-
-  
-
-    .navbar.navbar-scrolled {
-
-        box-shadow:
-            0 3px 15px rgba(0, 0, 0, 0.35);
-    }
-
 }
 
 
+/* =========================================================
+   425px — SAME TOGGLE EFFECT
+========================================================= */
 
+@media screen and (max-width: 425px) {
+
+    .navbar {
+        height: 65px;
+        padding: 0 16px;
+    }
+
+    .navbar-logo {
+        font-size: 15px;
+        letter-spacing: 1px;
+    }
+
+    .navbar-toggle {
+        display: block;
+        font-size: 25px;
+    }
+
+    .navbar-links {
+        display: none;
+    }
+
+    .navbar-links.menu-open {
+        display: flex;
+
+        position: absolute;
+
+        top: 65px;
+        left: 15px;
+        right: 15px;
+
+        flex-direction: column;
+
+        align-items: center;
+        justify-content: center;
+
+        gap: 18px;
+
+        padding: 25px 20px;
+
+        background: rgba(0, 0, 0, 0.96);
+
+        border-radius: 15px;
+
+        box-shadow:
+            0 10px 30px rgba(0, 0, 0, 0.35);
+
+        z-index: 10000;
+
+        animation: navbarMenuOpen 0.35s ease forwards;
+    }
+
+    .navbar-links.menu-open a {
+        display: block;
+
+        color: white !important;
+
+        font-size: 14px;
+
+        font-weight: 500;
+
+        letter-spacing: 1px;
+
+        text-decoration: none;
+
+        opacity: 0;
+
+        animation: navbarLinkOpen 0.35s ease forwards;
+    }
+
+    .navbar-links.menu-open a:nth-child(1) {
+        animation-delay: 0.05s;
+    }
+
+    .navbar-links.menu-open a:nth-child(2) {
+        animation-delay: 0.10s;
+    }
+
+    .navbar-links.menu-open a:nth-child(3) {
+        animation-delay: 0.15s;
+    }
+
+    .navbar-links.menu-open a:nth-child(4) {
+        animation-delay: 0.20s;
+    }
+
+    .navbar-links.menu-open a:nth-child(5) {
+        animation-delay: 0.25s;
+    }
+}
+
+/* =========================================================
+   360px — TOGGLE
+========================================================= */
 
 @media screen and (max-width: 360px) {
 
     .navbar {
         height: 60px;
-
         padding: 0 12px;
     }
 
-
     .navbar-logo {
         font-size: 13px;
-
         letter-spacing: 0.8px;
     }
 
-
     .navbar-toggle {
+        display: block;
         font-size: 23px;
     }
 
+    .navbar-links {
+        display: none;
+    }
 
     .navbar-links.menu-open {
+        display: flex;
+
         top: 60px;
 
         left: 12px;
-
         right: 12px;
 
         gap: 16px;
@@ -309,9 +385,43 @@
         padding: 22px 15px;
     }
 
-
     .navbar-links.menu-open a {
         font-size: 13px;
     }
+}
 
+
+/* =========================================================
+   SMOOTH MENU OPENING
+========================================================= */
+
+@keyframes navbarMenuOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-12px) scale(0.98);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+    }
+}
+
+
+/* =========================================================
+   SMOOTH LINK EFFECT
+========================================================= */
+
+@keyframes navbarLinkOpen {
+
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
 }
